@@ -20,9 +20,10 @@ Icotar generates simple, playful avatars for your app or website. Based on the l
 
 Setting up Icotars is easy with a simple and free HTTP API that you can use without an account!
 
-### Colorful Initials Avatars (NEW!) <small>[[Read initials documentation|initials]]</small>
+### Colorful Initials Avatars (NEW!)
+[[Read initials documentation|initials]]
 
-<p align="center">
+<p>
     <img src="https://icotar.com/initials/Craig%20Phares.png?s=40">
     <img src="https://icotar.com/initials/Jake%20Sully.png?s=40">
     <img src="https://icotar.com/initials/Neytiri.png?s=40">
