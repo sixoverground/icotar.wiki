@@ -4,7 +4,7 @@
 ## Colorful Initials Avatars (NEW!)
 [[Go to main documentation|home]] 
 
-<p align="center">
+<p>
   <img src="https://icotar.com/initials/Craig%20Phares.png?s=40">
   <img src="https://icotar.com/initials/Jake%20Sully.png?s=40">
   <img src="https://icotar.com/initials/Neytiri.png?s=40">
